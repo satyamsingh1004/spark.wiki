@@ -7,6 +7,7 @@
 Shuffle Phase: Both large tables will be repartitioned as per the Join keys across the partitions in the cluster.
 Sort Phase: Sort the data within each partition parallelly.
 Merge Phase: Join the sorted and partitioned data. It is merging of the dataset by iterating over the elements and joining the rows having the same value for the Join keys.
+* SMJ performs better than other joins most of the time and has a very scalable approach as it does away with the overhead of hashing and does not require the entire data to fit inside the memory.
 
 # Shuffle Hash Join
 * If one side is small enough to build local hash map
