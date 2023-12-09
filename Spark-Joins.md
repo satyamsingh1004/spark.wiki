@@ -2,6 +2,11 @@
 
 # Sort Merge Join
 * If join keys are sortable
+* The Sort-merge Join is the default Join and is preferred over Shuffle Hash Join.
+* It has 3 phases:
+Shuffle Phase: Both large tables will be repartitioned as per the Join keys across the partitions in the cluster.
+Sort Phase: Sort the data within each partition parallelly.
+Merge Phase: Join the sorted and partitioned data. It is merging of the dataset by iterating over the elements and joining the rows having the same value for the Join keys.
 
 # Shuffle Hash Join
 * If one side is small enough to build local hash map
