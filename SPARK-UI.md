@@ -2,6 +2,7 @@
 Summary Metrics
 Aggregated Metrics 
   Duration, GC Time, Input Size/Records
+Tasks
 
 # Sql/Dataframe
 DAG
