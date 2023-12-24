@@ -1,6 +1,6 @@
 * Since Spark 2.3 the default value of spark.sql.join.preferSortMergeJoin has been changed to true
 
-# Sort Merge Join
+# Sort Merge Join (Default)
 * If join keys are sortable
 * The Sort-merge Join is the default Join and is preferred over Shuffle Hash Join.
 * It has 3 phases:
