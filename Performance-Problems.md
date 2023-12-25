@@ -28,6 +28,12 @@
 * Broadcast the smaller table (broadcast join) 10 mb
 
 
+# Tiny file Problem
+
+## Mitigation
+* Optimize
+
+
 
 
 
