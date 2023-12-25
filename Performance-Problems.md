@@ -34,6 +34,12 @@
 * Optimize
 
 
+# Directory Scanning
+
+## Mitigation
+* Register data as table
+
+
 
 
 
