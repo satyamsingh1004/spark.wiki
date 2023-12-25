@@ -61,14 +61,6 @@
 ![image](https://github.com/satyamsingh1004/spark/assets/18613788/c0abdc66-11e8-46c5-85cc-bb1703043764)
 
 
-# Cost Optimization
-* Auto stop and start of Azure VMs
-* Serverless SQL warehouse
-* Cluster Utilization
-* Spot instances
-* System Tables
-
-
 # Other
 * sc.setJobDescription(“description1”)
 
