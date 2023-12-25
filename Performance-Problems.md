@@ -51,6 +51,29 @@
 * Use Tables
 
 
+# Spark Performance Troubleshooting
+* Find the longest running stages
+* Sort by Spills descending
+* Average CPU utilization should be around 70%
+* Input Partitions, Shuffle Partitions, Output Files, Skew , Spill, GC times
+* Expensive SQL operations – distinct, Not In (rather use Not Exists)
+
+![image](https://github.com/satyamsingh1004/spark/assets/18613788/c0abdc66-11e8-46c5-85cc-bb1703043764)
+
+
+# Cost Optimization
+* Auto stop and start of Azure VMs
+* Serverless SQL warehouse
+* Cluster Utilization
+* Spot instances
+* System Tables
+
+
+# Other
+* sc.setJobDescription(“description1”)
+
+
+
 
 
 
