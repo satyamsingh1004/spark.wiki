@@ -41,6 +41,18 @@
 
 
 
+# Schema Read
+* Inferring schemas of JSON, CSV files require a full read of the file to determine data types, even if we want a subset of data
+* Reading parquet file requires one time read of the schema
+* Supporting schema evolution is expensive
+
+## Mitigation
+* Provide the schema
+* Use Tables
+
+
+
+
 
 
 
