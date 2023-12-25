@@ -8,3 +8,27 @@
 * Decrease the size of partition by increasing the number of partitions
 * Allocate a cluster with more memory
 * Handle skew
+
+
+# Skew
+* An imbalance in the size of partitions
+* Skew can induce Spill
+
+## Mitigation
+* AQE
+* Salting
+
+
+# Shuffle
+* The act of moving data between executors (as a result of wide operations e.g. Join, Distinct, groupBy, orderBy)
+
+## Mitigation
+* Reduce network I/O by using fewer and larger workers
+* Reduce the amount of data being shuffled
+* Broadcast the smaller table (broadcast join) 10 mb
+
+
+
+
+
+
