@@ -1,3 +1,9 @@
+
+![image](https://github.com/user-attachments/assets/9b879d14-96a2-4042-9ec2-f3dcf7580e70)
+
+
+
+
 # What Happens when you run the Spark-Submit Command
 * First a Driver program is launched --> Driver program creates a Spark Context/Session --> Spark Context helps create the DAG  --> Once an action is encountered a Job is created which are subnitted to DAG scheduler --> DAG scheduler divides the DAG into stages and tasks , tasks are submitted to task scheduler --> Task Scheduler launches the tasks via the Cluster Manager on the different worker nodes --> For each partition of the data, a task is launched --> Once the tasks are completed, the results are shared back to the Driver program
 
